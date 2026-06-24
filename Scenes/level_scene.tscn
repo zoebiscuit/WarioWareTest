@@ -1,3 +1,60 @@
 [gd_scene format=3 uid="uid://3tjwciajyxin"]
 
-[node name="Node2D" type="Node2D"]
+[ext_resource type="Script" uid="uid://bnl8lh26dm3qa" path="res://Scenes/level_scene.gd" id="1_c7xwe"]
+[ext_resource type="Texture2D" uid="uid://w8tva4hbdm8m" path="res://BackgroundIMG.jpg" id="1_cn3xy"]
+[ext_resource type="Texture2D" uid="uid://dwwo7vqkdvvg" path="res://heartwitharrow.png" id="3_2fcgv"]
+
+[node name="levelscreen" type="Node2D" unique_id=1525519218]
+script = ExtResource("1_c7xwe")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1974602785]
+offset_right = 1150.0
+offset_bottom = 652.0
+texture = ExtResource("1_cn3xy")
+
+[node name="GarlicContainer" type="HBoxContainer" parent="." unique_id=1486751216]
+offset_left = 136.0
+offset_top = 71.0
+offset_right = 1647.0
+offset_bottom = 396.0
+scale = Vector2(0.56279385, 0.58976704)
+size_flags_horizontal = 4
+size_flags_vertical = 0
+
+[node name="Garlic" type="TextureRect" parent="GarlicContainer" unique_id=1408193281]
+layout_mode = 2
+texture = ExtResource("3_2fcgv")
+
+[node name="Garlic2" type="TextureRect" parent="GarlicContainer" unique_id=999624869]
+layout_mode = 2
+texture = ExtResource("3_2fcgv")
+
+[node name="Garlic3" type="TextureRect" parent="GarlicContainer" unique_id=481199661]
+layout_mode = 2
+texture = ExtResource("3_2fcgv")
+
+[node name="Garlic4" type="TextureRect" parent="GarlicContainer" unique_id=1920334138]
+layout_mode = 2
+texture = ExtResource("3_2fcgv")
+
+[node name="Garlic5" type="TextureRect" parent="GarlicContainer" unique_id=1943460433]
+layout_mode = 2
+texture = ExtResource("3_2fcgv")
+
+[node name="Timer" type="RichTextLabel" parent="." unique_id=840925626]
+offset_left = 565.0
+offset_top = 290.0
+offset_right = 764.0
+offset_bottom = 444.0
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/normal_font_size = 50
+text = "0.0"
+
+[node name="Level" type="RichTextLabel" parent="." unique_id=1948879194]
+offset_left = 369.0
+offset_top = 286.0
+offset_right = 542.0
+offset_bottom = 414.0
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/normal_font_size = 50
+text = "Level #"

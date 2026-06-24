@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dwk2vp0i4vsec"]
+
+[ext_resource type="Script" uid="uid://c1627x4o0jolq" path="res://themed_timer.gd" id="1_jnd3y"]
+
+[node name="ThemedTimer" type="Node2D" unique_id=706179539]
+script = ExtResource("1_jnd3y")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=520046285]
+offset_right = 40.0
+offset_bottom = 40.0
